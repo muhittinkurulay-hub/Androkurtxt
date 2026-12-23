@@ -1,0 +1,2 @@
+# Kursofttxt
+Txt goruntuleme
