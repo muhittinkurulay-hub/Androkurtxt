@@ -1,2 +1,2 @@
 # Kursofttxt
-Txt goruntuleme
+metin goruntuleme ve kaydetme uygulamasi
