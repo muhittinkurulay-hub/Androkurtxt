@@ -1,2 +1,2 @@
-# Kursofttxt
-metin goruntuleme ve kaydetme uygulamasi
+# Androkurtx
+metin goruntuleme duzenleme ve kaydetme uygulamasi
